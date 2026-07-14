@@ -1,0 +1,5 @@
+id,name,model_id:id,group_id:id,perm_read,perm_write,perm_create,perm_unlink
+access_sale_project_technology_user,sale.project.technology.user,model_sale_project_technology,group_project_information_user,1,0,0,0
+access_sale_project_technology_manager,sale.project.technology.manager,model_sale_project_technology,group_project_information_manager,1,1,1,1
+access_sale_order_requirement_user,sale.order.requirement.user,model_sale_order_requirement,group_project_information_user,1,1,1,0
+access_sale_order_requirement_manager,sale.order.requirement.manager,model_sale_order_requirement,group_project_information_manager,1,1,1,1
